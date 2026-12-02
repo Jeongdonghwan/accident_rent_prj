@@ -126,7 +126,7 @@ export const Header = () => (
       <Link href="/" className="logo"><b>{BRAND}</b><small>{BRAND_EN}</small></Link>
       <nav className="nav">
         <Link href="/#process">이용 절차</Link>
-        <Link href="/area/">지역</Link>
+        <Link href="/guide/">사고대차 안내</Link><Link href="/area/">지역</Link>
         <Link href="/blog/">블로그</Link>
         <a href={tel} className="nav-call"><IconPhone />{CONTACT.phone}</a>
       </nav>

@@ -5,13 +5,23 @@ import { OPEN_PAGES, getPage, pagePath, pageEncodedPath, canonicalPath, related 
 import { composeRay } from '../../lib/ray';
 import { BRAND } from '../../lib/site';
 import { breadcrumbJsonLd, faqJsonLd, itemListJsonLd, ogImages, serviceJsonLd } from '../../lib/jsonld';
+import { TOPICS, getTopic, composeTopic, topicEncodedPath } from '../../lib/topic';
+import TopicView from '../../components/TopicView';
+import { hash } from '../../lib/data';
 import { Actions, FixedLinks, HeroShot, IconArrow, JsonLd, PhotoRail } from '../../components/Common';
 import { heroPhoto, railPhotos } from '../../lib/photos';
 
 export const dynamicParams = false;
-export function generateStaticParams() { return OPEN_PAGES.map((p) => ({ slug: p.slug })); }
+export function generateStaticParams() { return [...OPEN_PAGES, ...TOPICS].map((p) => ({ slug: p.slug })); }
 
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
+  const tp = getTopic(params.slug);
+  if (tp) {
+    const c = composeTopic(tp); const url = topicEncodedPath(tp);
+    const cities = OPEN_PAGES.filter((x) => x.level === '시' && !x.variantOf);
+    const images = ogImages(cities[hash(tp.slug) % cities.length].slug, tp.kw);
+    return { title: c.title, description: c.description, alternates: { canonical: url }, openGraph: { type: 'article', siteName: BRAND, locale: 'ko_KR', title: c.title, description: c.description, url, images }, twitter: { card: 'summary_large_image', title: c.title, description: c.description, images } };
+  }
   const p = getPage(params.slug);
   if (!p) return {};
   const c = composeRay(p);
@@ -21,6 +31,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 }
 
 export default function KeywordPage({ params }: { params: { slug: string } }) {
+  const tp = getTopic(params.slug);
+  if (tp) return <TopicView t={tp} />;
   const p = getPage(params.slug);
   if (!p) notFound();
   const c = composeRay(p);
