@@ -3,6 +3,7 @@
 lib/photos.ts 의 heroPhoto() 와 같은 규칙 → 페이지 히어로와 og 썸네일이 같은 사진.
 글자는 가운데 630x630 안전영역(x 285~915) 안에 — 네이버가 정사각형으로 잘라 보여 준다.
 사용: python -I scripts/make_og.py [--force]   (브랜드·전화는 lib/site.ts에서 읽음)"""
+import os
 import json, re, sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageEnhance
@@ -58,7 +59,7 @@ def blog_posts():
     예약 글도 미리 만든다 — 이 사이트 deploy.sh 는 make_og 를 돌리지 않고 커밋된 public/og 를 그대로 쓰므로,
     날짜가 되어 글이 열리는 날 og 이미지가 이미 있어야 한다."""
     out = []
-    for f in sorted((ROOT / 'content' / 'blog').glob('*.md')):
+    for f in sorted((ROOT / 'content' / ('webblog' if os.environ.get('WEBBLOG') else 'blog')).glob('*.md')):
         if f.name.startswith('_'): continue
         head = f.read_text(encoding='utf-8').split('---', 2)[1]
         meta = {k.strip(): v.strip().strip("'") for k, v in (l.split(':', 1) for l in head.splitlines() if ':' in l)}

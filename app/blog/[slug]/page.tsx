@@ -22,7 +22,7 @@ const ogKey = (slug: string) => `blog-${slug}`;
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const p = getPost(params.slug);
   if (!p) return { robots: { index: false, follow: true } };
-  const title = `${p.title} | ${BRAND}`.length <= 60 ? `${p.title} | ${BRAND}` : p.title;
+  const title = `${p.title} | ${BRAND}`.length <= (process.env.WEBBLOG ? 40 : 60) ? `${p.title} | ${BRAND}` : p.title;
   const url = postEncodedPath(p);
   const images = ogImages(ogKey(p.slug), p.title);
   return {

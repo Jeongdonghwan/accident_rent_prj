@@ -1,0 +1,856 @@
+[
+ {
+  "keyword": "사고대차",
+  "volume": 2440,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사고대차렌트카",
+  "volume": 1010,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주사고대차",
+  "volume": 760,
+  "region": "청주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구사고대차",
+  "volume": 720,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산사고대차",
+  "volume": 680,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천사고대차",
+  "volume": 590,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원사고대차",
+  "volume": 510,
+  "region": "수원",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "충주사고대차",
+  "volume": 440,
+  "region": "충주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전사고대차",
+  "volume": 430,
+  "region": "대전",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "광주사고대차",
+  "volume": 390,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "교통사고렌트카",
+  "volume": 340,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "안산사고대차",
+  "volume": 310,
+  "region": "안산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "원주사고대차",
+  "volume": 310,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "전주사고대차",
+  "volume": 300,
+  "region": "전주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서산사고대차",
+  "volume": 290,
+  "region": "서산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "울산사고대차",
+  "volume": 260,
+  "region": "울산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "보험대차",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "세종사고대차",
+  "volume": 250,
+  "region": "세종",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "분당사고대차",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천안사고대차",
+  "volume": 190,
+  "region": "천안",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "자동차대차",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "교통사고대차",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수입차사고대차",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사고렌트카",
+  "volume": 130,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남사고대차",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "전기차사고대차",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포항사고대차",
+  "volume": 120,
+  "region": "포항",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "양산사고대차",
+  "volume": 120,
+  "region": "양산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "용인사고대차",
+  "volume": 110,
+  "region": "용인",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "테슬라사고대차",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오토바이대차",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산보험대차",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "옥천사고대차",
+  "volume": 85,
+  "region": "옥천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "사고렌트",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "자동차사고렌트",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울사고대차",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안양사고대차",
+  "volume": 80,
+  "region": "안양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산사고대차렌트카",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "사고대차렌트",
+  "volume": 70,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "자동차사고렌트카",
+  "volume": 70,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산사고대차",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택사고대차",
+  "volume": 70,
+  "region": "평택",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "구미사고대차",
+  "volume": 70,
+  "region": "구미",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "교통사고렌트",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "사고차렌트",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "동탄사고대차",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "차사고렌트",
+  "volume": 55,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "자동차사고대차",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대차서비스",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "렌트카대차",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부천사고대차",
+  "volume": 50,
+  "region": "부천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성사고대차",
+  "volume": 50,
+  "region": "화성",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "남양주사고대차",
+  "volume": 50,
+  "region": "남양주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "창원사고대차",
+  "volume": 50,
+  "region": "창원",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "사고대차렌트카비용",
+  "volume": 45,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "전기차대차",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사고차대차",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "gv80사고대차",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오산사고대차",
+  "volume": 40,
+  "region": "오산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "안성사고대차",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성남사고대차",
+  "volume": 40,
+  "region": "성남",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "경주사고대차",
+  "volume": 40,
+  "region": "경주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구사고대차렌트카",
+  "volume": 40,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "김해사고대차",
+  "volume": 40,
+  "region": "김해",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "보험대차렌트",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "순천사고대차",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대차렌탈",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대차렌트카",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "공주사고대차",
+  "volume": 35,
+  "region": "공주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "bmw사고대차",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포르쉐사고대차",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주사고대차",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아산사고대차",
+  "volume": 30,
+  "region": "아산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "의정부사고대차",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포사고대차",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구사고렌트",
+  "volume": 30,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "경산사고대차",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수입차사고렌트",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "렌트카사고대차",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "타이칸사고대차",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아반떼사고대차",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모델y사고대차",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포르쉐대차",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남사고대차",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산사고렌트카",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구사고렌트카",
+  "volume": 25,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "그랜저사고대차",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "차량사고대차",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이천사고대차",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "군포사고대차",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "고양사고대차",
+  "volume": 20,
+  "region": "고양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "수입차대차",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "슈퍼카사고대차",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "외제차사고대차",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "보험사고대차",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "g70사고대차",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "레이사고대차",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사고대차렌트비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대차렌트",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "사고차량대차",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대차렌트카",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "사고대차외제차",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사고대차업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "전기차사고렌트",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "qm6사고대차",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수리대차",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아이오닉5사고대차",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경기도사고대차",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "테슬라사고렌트",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "자차사고대차",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광주보험대차",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "당진사고대차",
+  "volume": 15,
+  "region": "당진",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "광주사고대차렌트카",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강서구사고대차",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양주사고대차",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "춘천사고대차",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "여수사고대차",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산사고렌트",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "임대차량",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "논산사고대차",
+  "volume": 15,
+  "region": "논산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "울산사고렌트",
+  "volume": 15,
+  "region": "울산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "제천사고대차",
+  "volume": 15,
+  "region": "제천",
+  "track": "클릭",
+  "status": "pending"
+ }
+]
