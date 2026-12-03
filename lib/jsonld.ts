@@ -1,5 +1,6 @@
 import { SITE_URL, UPDATED, BRAND, CONTACT, BUSINESS, LINKS } from './site';
 import { existsSync } from 'fs';
+import { OPEN_PAGES, hash } from './data';
 import { join } from 'path';
 
 // ListItem 썸네일(필수 — site-launch 체크리스트) — 그 페이지 og 카드: /<slug>/ → /og/<slug>.jpg, /blog/<slug>/ → /og/blog-<slug>.jpg.
@@ -9,8 +10,12 @@ const withOg = (li: Record<string, unknown>) => {
   const m = li.url.slice(SITE_URL.length).match(/^\/(?:(blog)\/)?([^/]+)\/$/);
   if (!m) return li;
   const name = `${m[1] ? 'blog-' : ''}${m[2]}.jpg`;
-  return existsSync(join(process.cwd(), 'public', 'og', decodeURIComponent(name))) ? { ...li, image: `${SITE_URL}/og/${name}` } : li;
+  if (existsSync(join(process.cwd(), 'public', 'og', decodeURIComponent(name)))) return { ...li, image: `${SITE_URL}/og/${name}` };
+  // 주제 페이지는 자기 og 파일이 없다 — 그 페이지 og 로 쓰는 시 페이지 카드를 붙인다(네이버 캐러셀은 image 필수)
+  return m[1] ? li : { ...li, image: `${SITE_URL}/og/${encodeURIComponent(topicOgSlug(decodeURIComponent(m[2])))}.jpg` };
 };
+const CITY = OPEN_PAGES.filter((x) => x.level === '시' && !x.variantOf);
+export const topicOgSlug = (slug: string) => CITY[hash(slug) % CITY.length].slug;
 
 
 export const businessJsonLd = () => ({
