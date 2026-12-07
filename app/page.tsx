@@ -9,8 +9,8 @@ import { getPosts, postEncodedPath } from '../lib/blog';
 
 // 메인 canonical·RSS (layout 의 alternates 를 덮으므로 types 도 같이)
 // WEBBLOG=1(서브도메인 블로그) 빌드: 메인 첫 화면 + 바로 아래 최근 글. webblog_out.py 가 data-webblog-home 이 있는 index.html 만 남긴다
-const BH_TITLE = `${BRAND} 블로그 | 사고대차 안내`;
-const BH_DESC = `${BRAND}가 쓰는 사고대차 블로그입니다. 무과실 대차 기간, 렌트비 청구, 과실 비율별 부담, 동급 차량 기준을 정리합니다.`;
+const BH_TITLE = '대구·대전·창원·수원·청주 사고대차·렌트카·보험대차 | 미소렌트카';
+const BH_DESC = '대구·대전·창원·수원·청주·울산·용인·고양·성남·전주 사고대차·렌트카·보험대차·사고렌트카·사고렌트·대차서비스. 수입차도 동급 대차, 미소렌트카';
 const BH_OG = ogImages('blog', `${BRAND} 블로그`);
 export const metadata: Metadata = process.env.WEBBLOG ? {
   title: BH_TITLE, description: BH_DESC,
