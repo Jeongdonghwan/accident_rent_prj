@@ -5,10 +5,19 @@ import { BRAND, CONTACT, OFFER, SITE_URL } from '../lib/site';
 import { faqJsonLd, itemListJsonLd, ogImages } from '../lib/jsonld';
 import { Actions, ClassTable, FaultCalc, FixedLinks, HeroShot, IconArrow, Img, JsonLd, PhotoRail, PostList, SectionHead } from '../components/Common';
 import { PHOTOS, STEP_PHOTOS, railPhotos } from '../lib/photos';
-import { getPosts } from '../lib/blog';
+import { getPosts, postEncodedPath } from '../lib/blog';
 
 // 메인 canonical·RSS (layout 의 alternates 를 덮으므로 types 도 같이)
-export const metadata: Metadata = { alternates: { canonical: '/', types: { 'application/rss+xml': `${SITE_URL}/rss.xml` } }, openGraph: { type: 'website', siteName: BRAND, locale: 'ko_KR', url: '/', images: ogImages('home', BRAND) } };
+// WEBBLOG=1(서브도메인 블로그) 빌드: 메인 첫 화면 + 바로 아래 최근 글. webblog_out.py 가 data-webblog-home 이 있는 index.html 만 남긴다
+const BH_TITLE = `${BRAND} 블로그 | 사고대차 안내`;
+const BH_DESC = `${BRAND}가 쓰는 사고대차 블로그입니다. 무과실 대차 기간, 렌트비 청구, 과실 비율별 부담, 동급 차량 기준을 정리합니다.`;
+const BH_OG = ogImages('blog', `${BRAND} 블로그`);
+export const metadata: Metadata = process.env.WEBBLOG ? {
+  title: BH_TITLE, description: BH_DESC,
+  alternates: { canonical: '/', types: { 'application/rss+xml': `${SITE_URL}/rss.xml` } },
+  openGraph: { type: 'website', siteName: BRAND, locale: 'ko_KR', title: BH_TITLE, description: BH_DESC, url: '/', images: BH_OG },
+  twitter: { card: 'summary_large_image', title: BH_TITLE, description: BH_DESC, images: BH_OG },
+} : { alternates: { canonical: '/', types: { 'application/rss+xml': `${SITE_URL}/rss.xml` } }, openGraph: { type: 'website', siteName: BRAND, locale: 'ko_KR', url: '/', images: ogImages('home', BRAND) } };
 
 const STEPS = [
   { t: '사고 접수', d: '상대 보험사에 사고를 접수하고 접수번호를 받아 둡니다.' },
@@ -24,7 +33,39 @@ const FAQ = [
   { q: '접수 시간은요?', a: `${CONTACT.hours}입니다. 전화 ${CONTACT.phone}, 문자 ${CONTACT.sms}.` },
 ];
 
+function BlogHome() {
+  const posts = getPosts();
+  return (
+    <main data-webblog-home>
+      <JsonLd data={itemListJsonLd(posts.slice(0, 30).map((p) => ({ kw: p.title, slug: p.slug, path: postEncodedPath(p) })))} />
+      <section className="hero hero-home">
+        <div className="wrap"><div className="hero-grid">
+          <div className="hero-copy">
+            <h1 className="hero-title"><span>{BRAND} 블로그,</span><span>사고 뒤 렌트 안내</span></h1>
+            <p className="hero-lead">사고가 난 뒤 대차를 받기 전에 알아 둘 것을 글로 정리합니다. 무과실 대차 기간, 렌트비 청구, 과실 비율별 부담을 다룹니다.</p>
+            <Actions dark />
+          </div>
+          <HeroShot p={PHOTOS.find((x) => x.file === 'road-04.jpg')!} kw="사고대차" />
+        </div>
+        <dl className="hero-specs">
+          <div><dt>고객 부담</dt><dd>무과실 0원</dd></div>
+          <div><dt>배차 기준</dt><dd>사고 차량 동급</dd></div>
+          <div><dt>접수</dt><dd>{CONTACT.hours}</dd></div>
+        </dl></div>
+      </section>
+      <div className="wrap content">
+        <section className="sec">
+          <SectionHead title="최신 블로그" sub={`${posts.length}편 · 새 글이 위에 옵니다.`} />
+          <PostList posts={posts.slice(0, 20)} />
+          <p data-reveal><Link href="/blog/" className="more">전체 글 보기 <IconArrow /></Link></p>
+        </section>
+      </div>
+    </main>
+  );
+}
+
 export default function Home() {
+  if (process.env.WEBBLOG) return <BlogHome />;
   const hubs = cityHubs();
   const posts = getPosts().slice(0, 4);
   return (
