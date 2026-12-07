@@ -6,8 +6,8 @@ import { Actions, IconArrow, JsonLd, PostList, SectionHead } from '../../compone
 import { BRAND } from '../../lib/site';
 
 const NAME = '사고대차 안내 글';
-const TITLE = `${NAME} | ${BRAND}`;
-const DESC = '무과실 사고 대차 기간, 대물배상 렌트비 청구, 과실 비율별 부담, 동급 차량 기준처럼 사고 뒤 렌트에서 자주 묻는 것을 하나씩 정리합니다.';
+const TITLE = process.env.WEBBLOG ? '울산·용인·고양·성남·전주 사고대차·사고렌트카·보험대차 | 미소렌트카' : `${NAME} | ${BRAND}`;
+const DESC = process.env.WEBBLOG ? '울산·용인·고양·성남·전주·대구·대전·창원·수원·청주 사고대차·사고렌트카·보험대차·수입차사고대차 전체 글. 접수부터 반납까지, 미소렌트카' : '무과실 사고 대차 기간, 대물배상 렌트비 청구, 과실 비율별 부담, 동급 차량 기준처럼 사고 뒤 렌트에서 자주 묻는 것을 하나씩 정리합니다.';
 export const metadata: Metadata = {
   title: TITLE, description: DESC,
   alternates: { canonical: '/blog/', types: { 'application/rss+xml': '/rss.xml' } },
