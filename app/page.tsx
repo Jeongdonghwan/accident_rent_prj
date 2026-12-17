@@ -6,6 +6,7 @@ import { faqJsonLd, itemListJsonLd, ogImages } from '../lib/jsonld';
 import { Actions, ClassTable, FaultCalc, FixedLinks, HeroShot, IconArrow, Img, JsonLd, PhotoRail, PostList, SectionHead } from '../components/Common';
 import { PHOTOS, STEP_PHOTOS, railPhotos } from '../lib/photos';
 import { getPosts, postEncodedPath } from '../lib/blog';
+import HomeMoreLinks from '../components/HomeMoreLinks';
 
 // 메인 canonical·RSS (layout 의 alternates 를 덮으므로 types 도 같이)
 // WEBBLOG=1(서브도메인 블로그) 빌드: 메인 첫 화면 + 바로 아래 최근 글. webblog_out.py 가 data-webblog-home 이 있는 index.html 만 남긴다
@@ -143,6 +144,8 @@ export default function Home() {
           <div className="faq">{FAQ.map((f) => <details key={f.q} data-reveal><summary>{f.q}<i /></summary><p>{f.a}</p></details>)}</div>
         </section>
       </div>
+
+      <HomeMoreLinks />
 
       <section className="closing">
         <div className="wrap" data-reveal>
