@@ -852,5 +852,26 @@
   "region": "제천",
   "track": "클릭",
   "status": "pending"
+ },
+ {
+  "keyword": "김천사고대차",
+  "volume": 15,
+  "region": "김천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "사고후렌트",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "익산사고대차",
+  "volume": 15,
+  "region": "익산",
+  "track": "클릭",
+  "status": "pending"
  }
 ]
